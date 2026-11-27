@@ -56,6 +56,3 @@ the same setup can be used for other frequency of operation.
 
 Thus the polar pattern and the gain of a waveguide horn antenna and parabolicantenna was measured and plotted.
 
-Beamwidth of horn antenna :
-
-Beamwidth of parabolic antenna:
