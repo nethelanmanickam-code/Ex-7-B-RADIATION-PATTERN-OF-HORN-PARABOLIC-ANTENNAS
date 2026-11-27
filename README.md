@@ -44,21 +44,14 @@ the same setup can be used for other frequency of operation.
 
 ### HORN ANTENNA
 
-Beam voltage :
 
-Beam current :
+### PARABOLIC ANTENNA
 
-### PARABOLICANTENNA
+<img width="684" height="870" alt="image" src="https://github.com/user-attachments/assets/39ed3a84-dd87-4fda-921a-23aaf35a7407" />
 
-Beam voltage :
+## GRAPH:
+<img width="700" height="935" alt="image" src="https://github.com/user-attachments/assets/0837f343-3dcc-4fb5-99a2-8f0a0ee725a5" />
 
-Beam current :
-
-Repeller voltage :
-
-~~~
-V1 : 
-~~~
 ## RESULT:
 
 Thus the polar pattern and the gain of a waveguide horn antenna and parabolicantenna was measured and plotted.
